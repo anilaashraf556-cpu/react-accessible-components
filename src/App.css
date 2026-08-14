@@ -1,0 +1,65 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f7fb;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.app {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.app h1 {
+  font-size: 42px;
+  margin-bottom: 40px;
+  color: #1e293b;
+}
+
+.component-section {
+  background: white;
+  margin: 25px auto;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.component-section h2 {
+  margin-top: 0;
+  color: #334155;
+}
+
+button {
+  padding: 8px 16px;
+  margin: 4px;
+  border: 1px solid #94a3b8;
+  border-radius: 6px;
+  background: white;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+button:hover {
+  background: #e0f2fe;
+}
+
+button:focus-visible {
+  outline: 3px solid #38bdf8;
+  outline-offset: 2px;
+}
+
+[role="tab"][aria-selected="true"] {
+  background: #0ea5e9;
+  color: white;
+  border-color: #0ea5e9;
+}
+
+[role="tabpanel"] {
+  margin-top: 15px;
+  color: #475569;
+}
